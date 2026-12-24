@@ -132,6 +132,7 @@ Start
 | [0012-integer-to-roman](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/0628-maximum-product-of-three-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -276,4 +277,8 @@ Start
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
