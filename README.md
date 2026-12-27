@@ -95,6 +95,7 @@ Start
 | [3498-reverse-degree-of-a-string](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -143,6 +144,7 @@ Start
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -198,6 +200,7 @@ Start
 | [2149-rearrange-array-elements-by-sign](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3498-reverse-degree-of-a-string](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/SauravAgarwal6/LeetcodeJourney/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
